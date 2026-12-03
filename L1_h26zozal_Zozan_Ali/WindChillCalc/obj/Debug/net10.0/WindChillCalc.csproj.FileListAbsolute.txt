@@ -1,0 +1,15 @@
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\bin\Debug\net10.0\WindChillCalc.exe
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\bin\Debug\net10.0\WindChillCalc.deps.json
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\bin\Debug\net10.0\WindChillCalc.runtimeconfig.json
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\bin\Debug\net10.0\WindChillCalc.dll
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\bin\Debug\net10.0\WindChillCalc.pdb
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\obj\Debug\net10.0\WindChillCalc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\obj\Debug\net10.0\WindChillCalc.AssemblyInfoInputs.cache
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\obj\Debug\net10.0\WindChillCalc.AssemblyInfo.cs
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\obj\Debug\net10.0\WindChillCalc.csproj.CoreCompileInputs.cache
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\obj\Debug\net10.0\WindChillCalc.dll
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\obj\Debug\net10.0\refint\WindChillCalc.dll
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\obj\Debug\net10.0\WindChillCalc.pdb
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\obj\Debug\net10.0\WindChillCalc.genruntimeconfig.cache
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\obj\Debug\net10.0\ref\WindChillCalc.dll
+C:\Users\Min\OneDrive\Apps\WindChillCalc\WindChillCalc\obj\Debug\net10.0\WindChil.34AA2967.Up2Date
